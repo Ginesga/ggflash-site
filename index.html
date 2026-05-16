@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GG Flash — Premium spaced repetition for adults</title>
+<meta name="description" content="A clean, private, FSRS-5 flashcard app for iPhone. Imports Anki .apkg decks. No accounts, no ads, no telemetry.">
+<style>
+  :root { color-scheme: light dark; --accent: #fa8c38; --muted: #888; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #ffffff;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #eaeaea; background: #111; }
+    .card { background: #1a1a1a; border-color: #2a2a2a; }
+  }
+  header { text-align: center; padding-bottom: 24px; }
+  .logo {
+    font-size: 14px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--accent); font-weight: 700;
+  }
+  h1 {
+    font-size: 44px; line-height: 1.15; margin: 12px 0 16px; letter-spacing: -0.02em;
+  }
+  .tagline { font-size: 19px; color: var(--muted); max-width: 540px; margin: 0 auto; }
+  .cta {
+    display: inline-block; margin-top: 28px;
+    padding: 14px 28px; border-radius: 999px;
+    background: var(--accent); color: #fff !important;
+    text-decoration: none; font-weight: 600; font-size: 16px;
+  }
+  .cta.secondary { background: transparent; color: var(--accent) !important; border: 1.5px solid var(--accent); margin-left: 8px; }
+  .features { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 56px; }
+  @media (max-width: 600px) { .features { grid-template-columns: 1fr; } }
+  .card {
+    border: 1px solid rgba(128,128,128,0.18);
+    background: #fafafa;
+    border-radius: 14px;
+    padding: 20px;
+  }
+  .card h3 { margin: 0 0 6px; font-size: 17px; color: var(--accent); }
+  .card p { margin: 0; font-size: 15px; color: var(--muted); }
+  footer {
+    margin-top: 64px; padding-top: 32px;
+    border-top: 1px solid rgba(128,128,128,0.18);
+    text-align: center; color: var(--muted); font-size: 14px;
+  }
+  footer a { color: var(--accent); text-decoration: none; margin: 0 8px; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">GG Flash</div>
+  <h1>Premium flashcards.<br>Your way.</h1>
+  <p class="tagline">FSRS-5 spaced repetition for serious adults. Import any Anki <code>.apkg</code>. No accounts. No ads. No telemetry.</p>
+  <a class="cta" href="#">Coming soon on the App Store</a>
+</header>
+
+<section class="features">
+  <div class="card">
+    <h3>FSRS-5 algorithm</h3>
+    <p>The modern successor to SM-2. Up to 30% fewer reviews for the same retention.</p>
+  </div>
+  <div class="card">
+    <h3>Bring your own decks</h3>
+    <p>Imports <code>.apkg</code> from Anki Desktop, AnkiMobile, AnkiDroid and AnkiWeb. Legacy and modern (zstd) formats.</p>
+  </div>
+  <div class="card">
+    <h3>Private by default</h3>
+    <p>Everything stays on your iPhone. No accounts, no servers, no analytics. Uninstall and every byte goes with it.</p>
+  </div>
+  <div class="card">
+    <h3>Built for focus</h3>
+    <p>Cloze, typed answers, furigana, conditional fields, flags, suspend, bury, undo. Keyboard shortcuts on iPad.</p>
+  </div>
+  <div class="card">
+    <h3>10 languages</h3>
+    <p>English, Spanish, Portuguese, French, Italian, German, Dutch, Chinese, Japanese, Russian.</p>
+  </div>
+  <div class="card">
+    <h3>Casio-inspired design</h3>
+    <p>Light, dark and system themes. Quiet typography. No mascots, no confetti, no nonsense.</p>
+  </div>
+</section>
+
+<footer>
+  <a href="privacy.html">Privacy</a> ·
+  <a href="support.html">Support</a> ·
+  <a href="mailto:senig2024@icloud.com">Contact</a>
+  <p style="margin-top:18px">© 2026 Gines García</p>
+  <p style="font-size:12px;margin-top:6px">Anki™ is a trademark of Ankitects Pty Ltd. GG Flash is not affiliated with Anki or AnkiWeb.</p>
+</footer>
+
+</body>
+</html>
